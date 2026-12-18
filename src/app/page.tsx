@@ -2,6 +2,7 @@ import Entrance from "@/components/experience/Entrance";
 import CreationCanvas from "@/components/experience/CreationCanvas";
 import Possibility from "@/components/story/Possibility";
 import Positioning from "@/components/story/Positioning";
+import WorkflowPreview from "@/components/story/WorkflowPreview";
 import EarlyAccess from "@/components/story/EarlyAccess";
 import Footer from "@/components/layout/Footer";
 
@@ -16,6 +17,7 @@ export default function HomePage() {
           <CreationCanvas />
           <Possibility />
           <Positioning />
+          <WorkflowPreview />
           <EarlyAccess />
         </main>
         <Footer />

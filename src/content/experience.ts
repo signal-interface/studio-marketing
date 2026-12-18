@@ -115,3 +115,44 @@ export const EXPAND = {
   back: "Back to your creation",
   note: "Drawn live in your browser from your idea — a demonstration, not Studio output.",
 } as const;
+
+export const WORKFLOW_PREVIEW = {
+  heading: "From direction to deliverable.",
+  description: "Explore how Studio is being designed to carry creative intent through planning, production and review.",
+  disclosure: "Illustrative workflows only. No AI models are called, no assets are generated and no production approval occurs here.",
+  examples: [
+    {
+      id: "brand",
+      title: "Brand & campaign",
+      brief: "Create a visual identity and launch campaign for a new idea.",
+      stages: [
+        { title: "Define the direction", detail: "Set the audience, visual references, palette and campaign requirements." },
+        { title: "Plan the work", detail: "Choose the proposed identity, imagery and campaign deliverables." },
+        { title: "Review & refine", detail: "Check the proposed outputs for consistency, usage rights and requirements." },
+        { title: "Prepare delivery", detail: "Assemble the approved brand and campaign assets for handoff." },
+      ],
+    },
+    {
+      id: "interface",
+      title: "Website & interface",
+      brief: "Translate a product brief into a coherent digital experience.",
+      stages: [
+        { title: "Define the direction", detail: "Identify the audience, interaction needs and approved design context." },
+        { title: "Plan the work", detail: "Outline the pages, components, responsive behavior and assets." },
+        { title: "Review & refine", detail: "Check accessibility, visual consistency and the proposed experience." },
+        { title: "Prepare delivery", detail: "Package the reviewed design and implementation requirements." },
+      ],
+    },
+    {
+      id: "motion",
+      title: "Motion & visual storytelling",
+      brief: "Turn a narrative into a coordinated sequence of visuals.",
+      stages: [
+        { title: "Define the direction", detail: "Set the story, tone, duration and reference material." },
+        { title: "Plan the work", detail: "Outline the storyboard, visual assets and motion requirements." },
+        { title: "Review & refine", detail: "Check continuity, timing, rights and creative direction." },
+        { title: "Prepare delivery", detail: "Package the reviewed production plan and intended output formats." },
+      ],
+    },
+  ],
+} as const;
