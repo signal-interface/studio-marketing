@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FOOTER } from "@/content/experience";
+import { GUIDES } from "@/content/guides";
 
 export default function Footer() {
   return (
@@ -12,6 +13,9 @@ export default function Footer() {
           </p>
         </div>
         <nav aria-label="Footer" className="site-footer-links">
+          {GUIDES.map(({ href, label }) => (
+            <Link key={href} href={href}>{label}</Link>
+          ))}
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
           <a href="https://faradaycapitalsystems.com" rel="noopener noreferrer">

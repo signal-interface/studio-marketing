@@ -115,3 +115,46 @@ export const EXPAND = {
   back: "Back to your creation",
   note: "Drawn live in your browser from your idea — a demonstration, not Studio output.",
 } as const;
+
+export const WORKFLOW_PREVIEW = {
+  heading: "From direction to deliverable.",
+  subject: CREATION.examples[0],
+  description: "Explore three possible workflows for a fictional exhibition inspired by “Saturn”, a sample idea from the",
+  canvasLink: "creation canvas",
+  disclosure: "Illustrative workflows only. No AI models are called, no assets are generated and no production approval occurs here.",
+  examples: [
+    {
+      id: "brand",
+      title: "Brand & campaign",
+      brief: "Turn Saturn’s rings into a mark that works on a street poster and a printed invitation.",
+      stages: [
+        { title: "Define the direction", detail: "Choose a monochrome palette and a silhouette visitors can recognise from a distance." },
+        { title: "Plan the work", detail: "Sketch the mark at poster scale, then reduce it to fit the invitation." },
+        { title: "Review & refine", detail: "Check the fine lines in print and confirm rights to the typeface." },
+        { title: "Prepare delivery", detail: "Package the mark, print layouts and usage notes for the exhibition team." },
+      ],
+    },
+    {
+      id: "interface",
+      title: "Website & interface",
+      brief: "Give the exhibition a home on the web, with a clear path from discovering Saturn to planning a visit.",
+      stages: [
+        { title: "Define the direction", detail: "Identify what visitors need first, from opening times to directions." },
+        { title: "Plan the work", detail: "Arrange the headline, artwork and visit details for desktop and mobile." },
+        { title: "Review & refine", detail: "Test the reading order, keyboard navigation and text contrast at both sizes." },
+        { title: "Prepare delivery", detail: "Share responsive layouts, component states and accessibility notes with developers." },
+      ],
+    },
+    {
+      id: "motion",
+      title: "Motion & visual storytelling",
+      brief: "Open on a detail of the rings. Pull back to reveal the planet, then settle on the exhibition title.",
+      stages: [
+        { title: "Define the direction", detail: "Set the pace of the reveal and decide how long the title should hold." },
+        { title: "Plan the work", detail: "Storyboard the close-up, the wide shot and the final title frame." },
+        { title: "Review & refine", detail: "Check the transition between frames, title legibility and artwork rights." },
+        { title: "Prepare delivery", detail: "Hand off the storyboard, timing notes and screen formats to the motion team." },
+      ],
+    },
+  ],
+} as const;

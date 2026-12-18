@@ -10,23 +10,14 @@
 // heading, subline and CTA stay server-rendered.
 // ─────────────────────────────────────────────────────────────
 
-import Link from "next/link";
 import CreationStudio from "@/components/creation/CreationStudio";
+import SiteHeader from "@/components/layout/SiteHeader";
 import { CANVAS } from "@/content/experience";
 
 export default function CreationCanvas() {
   return (
     <section id="canvas" className="creation-canvas" aria-labelledby="canvas-heading">
-      <header className="canvas-nav">
-        <Link href="/" className="canvas-brand">
-          {CANVAS.brand}
-        </Link>
-        <nav aria-label="Primary">
-          <a href="#waitlist" className="canvas-navlink">
-            {CANVAS.navCta}
-          </a>
-        </nav>
-      </header>
+      <SiteHeader current="/" />
 
       <div className="canvas-center">
         <CreationStudio

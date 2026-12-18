@@ -1,0 +1,37 @@
+.header {
+  flex-wrap: wrap;
+  column-gap: 24px;
+}
+
+.header > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: clamp(16px, 3vw, 40px);
+}
+
+.links a {
+  color: #55555a;
+}
+
+.links a[aria-current],
+.links a:hover,
+.links a:focus-visible {
+  color: var(--canvas-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+
+@media (max-width: 600px) {
+  .links {
+    flex-basis: 100%;
+    justify-content: space-between;
+    column-gap: 12px;
+    letter-spacing: 0.09em;
+  }
+}
